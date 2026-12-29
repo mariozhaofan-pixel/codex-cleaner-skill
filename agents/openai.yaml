@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Cleaner｜會話與快取清理"
+  short_description: "掃描會話媒體、抽幀、舊日誌和快取，核驗 Windows 回收站"
+  default_prompt: "使用 $codex-cleaner-skill 先檢查本機 Codex 會話和快取，列出清理範圍與可回收項目。"
